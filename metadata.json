@@ -1,0 +1,7 @@
+{
+  "name": "Soulmate Chronicles",
+  "description": "A deeply personal and romantic web application designed for couples to celebrate their journey together, featuring a memory timeline, photo gallery, and an AI-powered romantic poem generator.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
